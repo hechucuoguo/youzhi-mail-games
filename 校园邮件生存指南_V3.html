@@ -1,0 +1,1827 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f8f3e6"><title>校园邮件生存指南｜今天，你敢回邮件吗？</title><style>
+:root{--ink:#292e37;--paper:#f8f3e6;--white:#fffdf7;--muted:#706b61;--line:#d9d0bf;--yellow:#f6cc64;--blue:#d0e2f7;--green:#cce6d5;--purple:#e3d6f2;--pink:#f4d2d5;--red:#b8483e}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65;background-image:radial-gradient(#d7cdbb 0.8px,transparent 0.8px);background-size:18px 18px}button,input{font:inherit}button{cursor:pointer;color:inherit}button:disabled{cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #2769b0;outline-offset:3px}a{color:inherit}main{max-width:860px;margin:auto;padding:24px 22px 46px}header{max-width:920px;margin:auto;padding:17px 22px 4px;display:flex;justify-content:space-between;align-items:center;gap:10px}.brand{font-size:12px;font-weight:800;letter-spacing:1.1px}.brand b{color:var(--red)}.small{font-size:13px;color:var(--muted)}.top-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.flat{border:1px solid #b4aa99;border-radius:9px;padding:7px 12px;background:var(--white);font-size:13px;font-weight:650}.flat:hover{background:#f2e8d0}.panel{background:var(--white);border:2px solid var(--ink);border-radius:19px;padding:24px;box-shadow:5px 5px 0 var(--ink);margin-bottom:20px}.hero{text-align:center;padding:35px 28px 28px;max-width:650px;margin:auto}.kicker{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--muted)}h1,h2,h3,p{margin:0}h1{font-size:clamp(29px,6.4vw,48px);line-height:1.2;letter-spacing:-1.5px;font-weight:950}h2{font-size:clamp(23px,4.4vw,31px);line-height:1.28;font-weight:900}h3{font-size:17px;line-height:1.45;font-weight:850}.subtitle{color:var(--red);font-size:clamp(21px,4.5vw,30px);font-weight:900;margin:10px 0}.lead{margin:12px 0 19px;color:var(--muted)}.art{width:170px;height:118px;margin:10px auto 14px;position:relative;transform:rotate(-7deg)}.env{position:absolute;left:17px;top:20px;width:126px;height:82px;border:3px solid var(--ink);border-radius:10px;background:var(--yellow);box-shadow:5px 5px var(--ink);overflow:hidden}.env:before{content:'';position:absolute;width:88px;height:88px;border:2px solid var(--ink);background:#ffe5a0;transform:rotate(45deg);top:-55px;left:15px}.ping{position:absolute;right:0;top:5px;background:#ed9286;border:2px solid var(--ink);border-radius:9px;padding:3px 13px;font-size:19px;font-weight:900;transform:rotate(13deg)}.spark{position:absolute;left:0;top:0;font-size:26px;color:var(--red);font-weight:900}.formline{display:flex;gap:9px;margin:7px 0}.formline input{min-width:0;flex:1;border:2px solid var(--ink);border-radius:10px;background:#fff;padding:12px;font-size:16px}.primary,.secondary{border:2px solid var(--ink);border-radius:11px;padding:11px 17px;font-weight:850;box-shadow:3px 3px var(--ink);transition:transform .12s,box-shadow .12s;background:var(--yellow)}.primary:hover,.secondary:hover{transform:translate(-1px,-1px);box-shadow:4px 4px var(--ink)}.primary:active,.secondary:active{transform:translate(2px,2px);box-shadow:1px 1px var(--ink)}.primary:disabled,.secondary:disabled{opacity:.48;box-shadow:none;transform:none}.secondary{background:var(--white)}.wide{width:100%}.hero .primary{margin-top:16px}.error{color:#a12d28;font-size:13px;min-height:21px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.actions>button{flex:1 1 125px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}.tile{text-align:left;min-height:145px;border:2px solid var(--ink);border-radius:15px;padding:16px;box-shadow:4px 4px var(--ink);position:relative;transition:transform .13s;display:flex;flex-direction:column;gap:5px}.tile:hover{transform:translate(-2px,-2px)}.tile .glyph{font-size:32px;line-height:1.1}.tile h3{font-size:18px}.tile p{font-size:13px;color:#4e4c48}.tile .time{font-size:11px;font-weight:800;position:absolute;right:12px;top:12px;border:1px solid #777065;border-radius:20px;padding:1px 7px;background:#ffffff80}.tile .done{font-size:11px;font-weight:800;margin-top:auto}.progress{height:9px;border:1px solid var(--ink);border-radius:20px;background:#e5dfd2;overflow:hidden;margin:8px 0 0}.progress span{display:block;background:#7bb294;height:100%;transition:width .2s}.intro{margin-bottom:16px}.intro p{color:var(--muted);font-size:14px;margin-top:6px}.mail,.clue,.feedback,.note{border:1px solid var(--line);border-radius:12px;background:#f5f1e8;padding:14px;margin-top:11px}.mail .meta,.clue .meta{font-size:12px;color:var(--muted);font-weight:800;letter-spacing:.4px;margin-bottom:4px}.mail p,.clue p{margin-top:5px}.mail .bg{border-top:1px dashed #c6bdac;margin-top:10px;padding-top:9px;font-size:14px;color:#57534e}.question{font-weight:800;margin:16px 0 9px}.options{display:grid;gap:10px}.option{display:flex;gap:9px;align-items:flex-start;text-align:left;background:#fff;border:1.5px solid #bdb5a6;border-radius:11px;padding:13px 12px;font-size:15px;width:100%;line-height:1.55}.option:hover:not(:disabled){background:#fff4d5;border-color:var(--ink)}.option .letter{min-width:24px;font-weight:900;color:#716d63}.option:disabled{opacity:1;color:var(--ink);-webkit-text-fill-color:var(--ink)}.option.selected{border-color:#5275b2;background:#e1eafa;box-shadow:inset 0 0 0 1px #5275b2}.option.selected .letter{color:#395989;-webkit-text-fill-color:#395989}.option .answer-text{flex:1;min-width:0}.option .choice-mark{margin-left:auto;color:#395989;-webkit-text-fill-color:#395989;font-weight:900;flex:none}.style-options .option.selected{background:#eee5f7;border-color:#805ba5;box-shadow:inset 0 0 0 1px #805ba5}.style-options .option.selected .choice-mark{color:#805ba5;-webkit-text-fill-color:#805ba5}.clinic-choice.selected{background:#f8e0e5;border-color:#ae6177;box-shadow:inset 0 0 0 1px #ae6177}.clinic-choice.selected .check{background:#ae6177;color:white}.rule-card{border:2px solid var(--ink);border-radius:12px;background:var(--rule,#e1eafa);padding:13px 15px;margin:0 0 18px;box-shadow:2px 2px 0 var(--ink)}.rule-card h3{font-size:18px;margin-bottom:5px}.rule-card p{font-size:15px;color:var(--ink);line-height:1.6}.rule-card .rule-mini{font-size:13px;color:#494b4b;margin-top:5px}.case-title{font-size:19px;margin:14px 0 8px}.feedback .comment-label{font-size:13px;font-weight:850;color:#725323;margin-bottom:4px}.option:disabled .letter{color:#716d63;-webkit-text-fill-color:#716d63}.option.selected:disabled .letter{color:#395989;-webkit-text-fill-color:#395989}.feedback{background:#fef0c9;border-color:#dfc17b;font-size:14px}.feedback strong{display:block;margin-bottom:4px}.draft{background:#fff;border:1.5px solid #c5bfb0;border-radius:13px;padding:17px;margin-top:15px}.draft p,.secret-section p{margin:11px 0;line-height:2.15;overflow-wrap:anywhere}.token{display:inline;border:1px dashed #aaa69b;background:#f5f2eb;border-radius:5px;padding:2px 5px;margin:2px;line-height:1.65;text-align:left;overflow-wrap:anywhere;box-decoration-break:clone;-webkit-box-decoration-break:clone}.token:hover:not(:disabled){border-color:#544c41;background:#fff0c5}.token.marked{background:#ffe3a0;border:1px solid #996b23;box-shadow:0 1px 0 #996b23}.token.masked{background:#303a34;border:1px solid #303a34;color:white}.token.wrong{background:#ffe0d8;color:#9e312b;border:1px solid #b34d45}.token.right{background:#e1f2e4;color:#276441;border:1px solid #478b60}.token:disabled{opacity:1}.secret-section{border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px 15px;margin-top:12px}.counter{font-weight:800;font-size:14px}.hint{background:#fff1c7;border:1px dashed #ad8334;padding:10px 13px;border-radius:10px;margin:10px 0;font-size:14px}.result-card{text-align:center;border:2px solid var(--ink);border-radius:17px;padding:25px 20px;background:var(--accent,#e9e0cc);box-shadow:4px 4px var(--ink);position:relative;overflow:hidden;margin:8px 0 22px}.result-card .glyph{font-size:50px;line-height:1.2;margin:11px 0}.result-card h2{margin:7px 0}.score{font-size:39px;font-weight:950;line-height:1.2;margin:8px 0;letter-spacing:-1px}.result-card .comment{max-width:560px;margin:11px auto;font-size:16px;font-weight:650}.result-card .stamp{font-size:12px;letter-spacing:1px;color:#655a4c;margin-top:17px}.explain{display:grid;gap:10px;margin-top:14px}.explain article{border-bottom:1px dashed var(--line);padding:0 0 10px}.explain article:last-child{border-bottom:0}.explain p{font-size:14px;color:#57534c;margin:4px 0}.status{font-size:12px;font-weight:800}.status.ok{color:#30754d}.status.no{color:#b2453b}.note{font-size:13px;color:#5c584f;background:#f4eee1}.badge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:15px 0}.badge-tile{border:1.5px solid var(--ink);border-radius:13px;padding:14px 7px;text-align:center;min-height:105px;background:#eee9dd}.badge-tile.locked{opacity:.55;filter:grayscale(1);border-style:dashed}.badge-tile .glyph{font-size:28px}.badge-tile b{display:block;font-size:13px}.badge-tile span{font-size:11px;color:#635e54}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:15px 0}.stat{border:1px solid var(--line);background:#f4efe4;border-radius:12px;text-align:center;padding:12px}.stat b{display:block;font-size:27px}.rank{width:100%;border-collapse:collapse;font-size:14px}.rank th,.rank td{padding:9px 5px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.rank th:last-child,.rank td:last-child{text-align:right}.bar-row{margin:12px 0}.bar-row .progress span{background:#bd788a}.clinic-choice{align-items:center}.clinic-choice .check{border:1.5px solid #8a6d7d;border-radius:5px;width:22px;height:22px;flex:none;display:grid;place-items:center}.clinic-choice .desc{font-size:13px;color:var(--muted);display:block}.personality{display:flex;gap:12px;align-items:center;background:#eee5f7;border:1px solid #bcabd2;padding:13px;border-radius:12px;margin-top:20px;text-align:left;width:100%}.personality .glyph{font-size:25px}.personality b{display:block}.personality .small{font-size:12px}.foot{text-align:center;color:var(--muted);font-size:12px;margin-top:26px}.notice{font-size:13px;padding:10px;border:1px solid #cda568;background:#fff1cb;border-radius:9px;margin:10px 0}.screen-reader{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:10px 16px;border-radius:12px;background:var(--ink);color:white;z-index:5;font-size:14px;max-width:90vw;text-align:center;box-shadow:0 4px 12px #0003}#toast:empty{display:none}.share-preview{display:block;width:min(100%,340px);margin:15px auto;border-radius:12px;border:1px solid var(--line)}.confetti{animation:pop .35s ease-out}@keyframes pop{from{transform:scale(.94);opacity:.5}to{transform:scale(1);opacity:1}}@media(min-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:165px}}@media(max-width:480px){main{padding:14px 14px 30px}header{padding:12px 14px 1px}.panel{padding:17px;box-shadow:3px 3px var(--ink);border-radius:15px}.hero{padding:24px 17px}.grid{gap:11px}.tile{padding:13px;min-height:157px;box-shadow:3px 3px var(--ink)}.tile h3{font-size:16px}.tile p{font-size:12px}.tile .time{right:8px;top:8px;font-size:10px}.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.draft{padding:12px}.option{padding:11px}.top-actions .flat{padding:5px 8px}.result-card{padding:21px 12px}.brand{letter-spacing:.1px}.primary,.secondary{padding:10px 12px}.formline .secondary{white-space:nowrap}.rank{font-size:12px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><header><div class="brand"><b>邮知助手</b> / 校园邮件生存指南</div><div id="nav" class="top-actions"></div></header><main id="app"></main><div id="toast" role="status" aria-live="polite"></div><noscript>请开启 JavaScript 后参与游戏。</noscript><script>
+'use strict';
+const BANK={
+  "survival": [
+    {
+      "who": "导师",
+      "subject": "论文初稿",
+      "mail": "你的论文初稿怎么还没发给我？",
+      "bg": "你已完成文献综述，正在分析数据，预计周五提交。",
+      "opts": [
+        {
+          "text": "老师，我也想知道为什么还没写完。",
+          "feedback": "勇气值拉满。建议先看看自己还有几年才能毕业。"
+        },
+        {
+          "text": "老师，快了快了，真的快了。",
+          "feedback": "三个快了，凑不出一个具体日期。"
+        },
+        {
+          "text": "老师您好，文献综述已完成，目前正在分析数据，预计周五提交初稿。",
+          "feedback": "满分回复！有进度、有计划，导师看完都不用追问第二封。"
+        },
+        {
+          "text": "先标记未读，假装没看见。",
+          "feedback": "邮件可以标记未读，导师不能标记失忆。"
+        }
+      ],
+      "correct": 2,
+      "tip": "如实说明当前进度与可兑现的时间。"
+    },
+    {
+      "who": "导师",
+      "subject": "约见讨论",
+      "mail": "本周四下午可以来讨论论文吗？",
+      "bg": "周四有必修课，周五下午空闲。",
+      "opts": [
+        {
+          "text": "老师您好，周四下午有必修课，请问周五下午是否方便？",
+          "feedback": "有礼貌，有主见，还有解决方案。导师捡到宝了！"
+        },
+        {
+          "text": "可以，到时候再想办法。",
+          "feedback": "现在的你负责答应，未来的你负责崩溃。"
+        },
+        {
+          "text": "老师，我没空。",
+          "feedback": "老师知道你没空了，但还是不知道你什么时候有空。"
+        },
+        {
+          "text": "老师您再约一个吧。",
+          "feedback": "老师再约一个，你要是还没空呢？准备玩几轮？"
+        }
+      ],
+      "correct": 0,
+      "tip": "明确冲突与可选时间，不作无法兑现的承诺。"
+    },
+    {
+      "who": "导师",
+      "subject": "修改意见",
+      "mail": "请根据附件修改摘要和图2，周一前发我。",
+      "bg": "你已修改摘要，图2还未处理，预计周一前可完成。",
+      "opts": [
+        {
+          "text": "老师，已全部改好。",
+          "feedback": "图2：请问我是什么时候被改好的？"
+        },
+        {
+          "text": "老师，收到。",
+          "feedback": "收到是收到了，老师还不知道你改到哪了。"
+        },
+        {
+          "text": "老师，我觉得原稿就挺好的。",
+          "feedback": "原稿挺好的，倒是可以说说为什么。老师的修改意见还等着你呢。"
+        },
+        {
+          "text": "老师您好，摘要已修改，图2正在处理，预计周一前发送完整修改稿。",
+          "feedback": "漂亮！逐项交代，绝不虚报进度。导师最省心的学生就是你！"
+        }
+      ],
+      "correct": 3,
+      "tip": "分别回应每个要求，不把未完成说成已完成。"
+    },
+    {
+      "who": "意向导师",
+      "subject": "科研项目咨询",
+      "mail": "可以简单介绍你的研究兴趣和相关经历吗？",
+      "bg": "你对自然语言处理感兴趣，做过文本分类课程项目，没有论文发表。",
+      "opts": [
+        {
+          "text": "老师，我对任何方向都感兴趣。",
+          "feedback": "什么都感兴趣，唯独没介绍你具体对什么感兴趣。"
+        },
+        {
+          "text": "老师您好，我对自然语言处理感兴趣，曾完成文本分类课程项目，希望进一步了解您的研究方向。",
+          "feedback": "太会了！兴趣明确，经历真实，还能接上老师的话题。进组沟通高手！"
+        },
+        {
+          "text": "老师，我发表过多篇论文。",
+          "feedback": "建议先别发。老师下一句可能就是「把论文发我看看」。"
+        },
+        {
+          "text": "老师，您先告诉我能不能进组。",
+          "feedback": "老师连你会什么都不知道，你已经开始等录取通知了。"
+        }
+      ],
+      "correct": 1,
+      "tip": "用真实经历说明兴趣，不夸大成果。"
+    },
+    {
+      "who": "实习HR",
+      "subject": "面试邀请",
+      "mail": "明天下午两点能参加线上面试吗？",
+      "bg": "明天下午考试，后天下午有空。",
+      "opts": [
+        {
+          "text": "不行，我考试。",
+          "feedback": "考试的事说清楚了，面试的事是一点没安排。"
+        },
+        {
+          "text": "您好，感谢邀请！明天下午有考试，请问后天下午是否方便安排面试？",
+          "feedback": "还没入职，职业素养已经提前上岗了。绝杀！"
+        },
+        {
+          "text": "可以，到时候再说。",
+          "feedback": "建议在简历技能栏补充一下分身术。"
+        },
+        {
+          "text": "先不回，显得我很忙。",
+          "feedback": "不用显得很忙了，HR已经在忙着约下一位了。"
+        }
+      ],
+      "correct": 1,
+      "tip": "提供明确可选时间，不盲目接受。"
+    },
+    {
+      "who": "实习HR",
+      "subject": "录用确认",
+      "mail": "请在周五前确认是否接受录用。",
+      "bg": "你还需要了解实习开始日期，今天是周三。",
+      "opts": [
+        {
+          "text": "我接受，具体的以后再说。",
+          "feedback": "连什么时候上班都不知道，你倒是答应得挺快。"
+        },
+        {
+          "text": "我考虑一下。",
+          "feedback": "考虑可以，顺便告诉HR你什么时候考虑完。"
+        },
+        {
+          "text": "您好，感谢录用通知。请问实习预计何时开始？我会在周五前确认是否接受。",
+          "feedback": "漂亮！稳住机会，问清条件，还给出答复时间。这个 offer 接得真有水平！"
+        },
+        {
+          "text": "不回就代表我同意。",
+          "feedback": "HR要的是录用确认，不是阅读理解。"
+        }
+      ],
+      "correct": 2,
+      "tip": "先核实影响决定的信息，再在期限内答复。"
+    },
+    {
+      "who": "实习HR",
+      "subject": "面试后跟进",
+      "mail": "面试结束时对方说预计本周一通知结果。",
+      "bg": "现在是周三，尚未收到结果。",
+      "opts": [
+        {
+          "text": "您好，感谢此前的面试机会，想请问招聘流程是否有更新？如需补充材料，我可以配合。",
+          "feedback": "教科书级跟进！不卑不亢，问得清楚又有分寸。职场沟通高手！"
+        },
+        {
+          "text": "在吗？在吗？在吗？",
+          "feedback": "连发三个在吗，对方还是不知道你要干什么。"
+        },
+        {
+          "text": "你们是不是忘了我？",
+          "feedback": "结果还没问到，委屈倒是先表达上了。"
+        },
+        {
+          "text": "请今天必须给我结果。",
+          "feedback": "还没入职，已经开始给HR定截止日期了。"
+        }
+      ],
+      "correct": 0,
+      "tip": "超过预计回复时间后，简短礼貌地跟进。"
+    },
+    {
+      "who": "课程老师",
+      "subject": "作业延期",
+      "mail": "报告请于今天18点前提交。",
+      "bg": "你因设备故障无法按时完成，预计明天12点完成。",
+      "opts": [
+        {
+          "text": "老师，我已经提交了。",
+          "feedback": "建议撤回，老师真的会去查。"
+        },
+        {
+          "text": "老师，我晚点发。",
+          "feedback": "晚点是几点？老师还得负责解谜是吧。"
+        },
+        {
+          "text": "老师，电脑坏了所以不用交了吧？",
+          "feedback": "申请延期的见过，申请取消作业的还是头一次见。"
+        },
+        {
+          "text": "老师您好，因设备故障报告无法按时完成，想申请延期至明天12点提交，请问是否可以？",
+          "feedback": "漂亮！电脑掉链子了，你的沟通能力可一点没掉。这个延期申请写得太稳了！"
+        }
+      ],
+      "correct": 3,
+      "tip": "申请延期不等于已经获得延期。"
+    },
+    {
+      "who": "课程老师",
+      "subject": "附件去哪了",
+      "mail": "收到你的邮件，但好像没有报告附件。",
+      "bg": "你确实忘记添加附件，报告已完成。",
+      "opts": [
+        {
+          "text": "老师，您再找一下。",
+          "feedback": "自己没发附件，还给老师布置上作业了。"
+        },
+        {
+          "text": "老师您好，抱歉上封邮件漏附报告，现补发，请查收。",
+          "feedback": "教科书级救场！会犯错不可怕，会补救才是真高手。记得这次真把附件加上！"
+        },
+        {
+          "text": "老师，我肯定发了。",
+          "feedback": "自信已送达，附件仍在本地。"
+        },
+        {
+          "text": "老师，报告内容如下（粘贴全文）。",
+          "feedback": "老师要的是一个文件，你倒是让老师自己复制粘贴了。"
+        }
+      ],
+      "correct": 1,
+      "tip": "补发时先确认附件已经添加。"
+    },
+    {
+      "who": "教务老师",
+      "subject": "课程咨询",
+      "mail": "课程补选安排见附件。",
+      "bg": "附件说明补选截止周五；你想确认是否需要导师签字，附件没有说明。",
+      "opts": [
+        {
+          "text": "老师，补选什么时候结束？",
+          "feedback": "老师已经把答案放进附件了。你这封邮件发得有点早。"
+        },
+        {
+          "text": "老师，我已经补选成功了。",
+          "feedback": "补选手续还没问明白，成功通知倒是先发出去了。"
+        },
+        {
+          "text": "老师您好，我已阅读补选安排，请问申请时是否需要导师签字？谢谢。",
+          "feedback": "太会问了！先读附件，只问缺失的信息。教务老师最想收到的邮件！"
+        },
+        {
+          "text": "老师，附件太长，请全部解释一下。",
+          "feedback": "附件都发给你了，你还想让老师给你开个讲解专场。"
+        }
+      ],
+      "correct": 2,
+      "tip": "先检查现有资料，再询问未明确的事项。"
+    },
+    {
+      "who": "社团同学",
+      "subject": "周末帮忙",
+      "mail": "周六能来帮忙布置场地吗？",
+      "bg": "你周六另有安排，无法参加，不想编理由。",
+      "opts": [
+        {
+          "text": "谢谢你想到我！周六我已有安排，没办法参加，祝活动顺利。",
+          "feedback": "漂亮！不编理由，不勉强自己，还照顾到对方的感受。拒绝的艺术满分！"
+        },
+        {
+          "text": "我可能突然生病。",
+          "feedback": "周六还没到，你连周六生什么病都开始安排了。"
+        },
+        {
+          "text": "好吧。",
+          "feedback": "答应得很爽快。周六怎么同时出现在两个地方呢？"
+        },
+        {
+          "text": "先不回，对方会懂。",
+          "feedback": "你不回复，对方是该另找人，还是继续等你？"
+        }
+      ],
+      "correct": 0,
+      "tip": "拒绝可以简单、明确、友好。"
+    },
+    {
+      "who": "项目队友",
+      "subject": "进度确认",
+      "mail": "我今晚把数据表发你。",
+      "bg": "明早需要汇总，队友截至今晚9点尚未发送。",
+      "opts": [
+        {
+          "text": "你是不是又忘了？",
+          "feedback": "才九点，今晚还没过完呢。先问问数据什么时候能发。"
+        },
+        {
+          "text": "算了，我自己猜数据。",
+          "feedback": "队友迟到，你直接准备伪造数据了？"
+        },
+        {
+          "text": "在吗？",
+          "feedback": "对方就算回个在，你还得再问一遍正事。"
+        },
+        {
+          "text": "你好，想确认一下数据表今晚是否方便发出？明早需要汇总，如有困难我们可以协调。",
+          "feedback": "催得太有水平了！有期限、有理由、还能协调。谁跟你组队谁省心！"
+        }
+      ],
+      "correct": 3,
+      "tip": "催促时说明事项、期限及协调可能。"
+    },
+    {
+      "who": "活动主办方",
+      "subject": "合作邀请",
+      "mail": "希望邀请你们社团参加活动，请确认。",
+      "bg": "你愿意了解，但需要知道活动时间和分工后才能决定。",
+      "opts": [
+        {
+          "text": "我们一定参加。",
+          "feedback": "活动是哪天都不知道，你们社团就已经确定有空了？"
+        },
+        {
+          "text": "感谢邀请！我们有兴趣了解，请问活动时间及社团需要承担的工作是什么？确认后再回复是否参加。",
+          "feedback": "太稳了！有兴趣就了解，不清楚就问，绝不替团队乱承诺。靠谱负责人！"
+        },
+        {
+          "text": "没问题，全都交给我们。",
+          "feedback": "连要做什么都没问，就准备全包了。建议先征求队友意见。"
+        },
+        {
+          "text": "我们不参加。",
+          "feedback": "你明明有兴趣，怎么连了解一下的机会都不给自己？"
+        }
+      ],
+      "correct": 1,
+      "tip": "信息不足时主动提问，不替团队承诺。"
+    },
+    {
+      "who": "海外教授",
+      "subject": "Meeting availability",
+      "mail": "Could you meet on Tuesday at 10 a.m.?",
+      "bg": "你确认周二10点有空。",
+      "opts": [
+        {
+          "text": "Maybe, I will see.",
+          "feedback": "明明周二有空，偏要让教授再等你确认一次。"
+        },
+        {
+          "text": "Yes.",
+          "feedback": "意思是到了。教授可能以为你按字收费。"
+        },
+        {
+          "text": "Dear Professor, thank you for your invitation. Tuesday at 10 a.m. works for me. I look forward to our meeting.",
+          "feedback": "Perfect！时间确认得清清楚楚，礼貌也没落下。英文邮件高手就是你！"
+        },
+        {
+          "text": "I can meet on Thursday.",
+          "feedback": "教授约的是周二。你这封回信准备顺便改他的日程吗？"
+        }
+      ],
+      "correct": 2,
+      "tip": "英文邮件也要准确确认时间和意图。"
+    },
+    {
+      "who": "交流项目办公室",
+      "subject": "Application documents",
+      "mail": "Please submit your transcript by Friday.",
+      "bg": "你已准备成绩单，但不知道是否需要翻译件。",
+      "opts": [
+        {
+          "text": "Dear team, thank you for the reminder. I have prepared my transcript. Could you confirm whether a translated copy is required?",
+          "feedback": "漂亮！说明真实进度，问清翻译要求。国际交流邮件的标准操作！"
+        },
+        {
+          "text": "I have submitted all documents.",
+          "feedback": "成绩单还在你手里，邮件里却已经提交了。"
+        },
+        {
+          "text": "I will submit it next month.",
+          "feedback": "对方要的是本周五，你倒是给自己延了一个月。"
+        },
+        {
+          "text": "Translate it for me, thanks.",
+          "feedback": "人家负责收材料，你直接把翻译工作也分配过去了。"
+        }
+      ],
+      "correct": 0,
+      "tip": "分清已准备、已提交与仍需确认的事项。"
+    }
+  ],
+  "find": [
+    {
+      "title": "导师的神秘会议",
+      "clues": [
+        {
+          "title": "导师最新来信",
+          "text": "周五下午3点讨论项目进展与后续研究计划，地点见附件。可能邀请王教授，尚未确认。"
+        },
+        {
+          "title": "会议安排.pdf",
+          "text": "地点 B405；当天携带两页研究摘要，无需提前提交。"
+        },
+        {
+          "title": "最新项目记录",
+          "text": "已完成两组实验，剩余实验正在进行。"
+        }
+      ],
+      "lines": [
+        [
+          "老师您好！"
+        ],
+        [
+          "我会于",
+          {
+            "text": "周四下午3点",
+            "points": 25,
+            "why": "最新来信是周五下午3点。",
+            "source": 0
+          },
+          "前往",
+          {
+            "text": "B405会议室",
+            "points": 0,
+            "why": "附件指定 B405。",
+            "source": 1
+          },
+          "参加会议。"
+        ],
+        [
+          "目前已完成",
+          {
+            "text": "两组实验",
+            "points": 0,
+            "why": "项目记录确认已完成两组。",
+            "source": 2
+          },
+          "，会将",
+          {
+            "text": "两页研究摘要",
+            "points": 0,
+            "why": "页数与附件一致。",
+            "source": 1
+          },
+          {
+            "text": "明天之前提交",
+            "points": 35,
+            "why": "附件要求当天携带，不需要提前提交。",
+            "source": 1
+          },
+          "。"
+        ],
+        [
+          "得知您",
+          {
+            "text": "已确认邀请王教授",
+            "points": 40,
+            "why": "可能邀请不等于已经确认。",
+            "source": 0
+          },
+          "参加，期待",
+          "讨论后续研究计划",
+          "。"
+        ],
+        [
+          "谢谢老师！"
+        ]
+      ],
+      "hint": "再读一下会议安排与最新来信。"
+    },
+    {
+      "title": "消失的实习面试",
+      "clues": [
+        {
+          "title": "HR最新邮件",
+          "text": "面试改为周三北京时间15:00，线上进行。预计30分钟，面试链接将在当天发出。"
+        },
+        {
+          "title": "旧邮件",
+          "text": "原安排：周二14:00，线下，地点C座。旧安排已取消。"
+        },
+        {
+          "title": "准备说明",
+          "text": "请提前准备简历PDF和作品链接；摄像头建议开启，并非强制。"
+        }
+      ],
+      "lines": [
+        [
+          "您好，感谢安排！"
+        ],
+        [
+          "我确认参加",
+          {
+            "text": "周二",
+            "points": 25,
+            "why": "最新安排是周三。",
+            "source": 0
+          },
+          {
+            "text": "北京时间15:00",
+            "points": 0,
+            "why": "时间正确。",
+            "source": 0
+          },
+          "的",
+          {
+            "text": "线上面试",
+            "points": 0,
+            "why": "最新通知明确线上进行。",
+            "source": 0
+          },
+          "，预计",
+          {
+            "text": "30分钟",
+            "points": 0,
+            "why": "最新通知预计30分钟。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "我会准备简历PDF和作品链接，面试地点为",
+          {
+            "text": "C座",
+            "points": 35,
+            "why": "旧邮件中的地点已随旧安排取消。",
+            "source": 1
+          },
+          "。"
+        ],
+        [
+          "我了解",
+          {
+            "text": "必须全程开启摄像头",
+            "points": 40,
+            "why": "仅建议开启，不能写成强制。",
+            "source": 2
+          },
+          "，期待交流。"
+        ]
+      ],
+      "hint": "对照最新通知、历史邮件和准备说明。"
+    },
+    {
+      "title": "奖学金到底还有几天",
+      "clues": [
+        {
+          "title": "学院通知（最新）",
+          "text": "申请截止周五17:00；本科二年级及以上可申请。审核结果预计下月公布。"
+        },
+        {
+          "title": "申请须知.pdf",
+          "text": "需提交申请表、成绩单。推荐信可选。个人陈述最多500字。"
+        },
+        {
+          "title": "个人记录",
+          "text": "本人本科三年级，申请表已填写，成绩单尚未下载。"
+        }
+      ],
+      "lines": [
+        [
+          "老师您好，我是",
+          {
+            "text": "本科三年级",
+            "points": 0,
+            "why": "与个人记录一致。",
+            "source": 2
+          },
+          "学生。"
+        ],
+        [
+          "我将于",
+          {
+            "text": "周六17:00",
+            "points": 25,
+            "why": "截止是周五17:00。",
+            "source": 0
+          },
+          "前提交申请表和",
+          {
+            "text": "待下载的成绩单",
+            "points": 0,
+            "why": "个人记录说明成绩单尚未下载。",
+            "source": 2
+          },
+          "，审核结果",
+          {
+            "text": "预计下月公布",
+            "points": 0,
+            "why": "最新通知说明预计下月公布。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "我会准备",
+          {
+            "text": "必交推荐信",
+            "points": 35,
+            "why": "推荐信是可选材料。",
+            "source": 1
+          },
+          "及",
+          {
+            "text": "至少500字的个人陈述",
+            "points": 40,
+            "why": "最多500字，不是至少500字。",
+            "source": 1
+          },
+          "。"
+        ]
+      ],
+      "hint": "重点看看申请须知中的限定词。"
+    },
+    {
+      "title": "论文修改意见迷局",
+      "clues": [
+        {
+          "title": "编辑最新邮件",
+          "text": "修订截止6月18日。需上传修订稿与逐条回复，图3须修改，图2可保持原样。"
+        },
+        {
+          "title": "旧版本意见",
+          "text": "曾要求修改图2；最新邮件已撤销该要求。"
+        },
+        {
+          "title": "作者记录",
+          "text": "摘要已修改，图3尚未完成；作者顺序暂未讨论。"
+        }
+      ],
+      "lines": [
+        [
+          "您好！我们会在",
+          {
+            "text": "6月28日",
+            "points": 25,
+            "why": "截止日期是6月18日。",
+            "source": 0
+          },
+          "前提交",
+          {
+            "text": "修订稿与逐条回复",
+            "points": 0,
+            "why": "两份材料确实需要。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "目前",
+          {
+            "text": "摘要已修改",
+            "points": 0,
+            "why": "作者记录确认摘要已修改。",
+            "source": 2
+          },
+          "，",
+          {
+            "text": "图3尚未完成",
+            "points": 0,
+            "why": "作者记录确认图3尚未完成。",
+            "source": 2
+          },
+          "。"
+        ],
+        [
+          "我们会",
+          {
+            "text": "按要求修改图2",
+            "points": 35,
+            "why": "旧要求已被撤销，图2可保持原样。",
+            "source": 1
+          },
+          "，并按",
+          {
+            "text": "已商定的新作者顺序",
+            "points": 40,
+            "why": "作者顺序尚未讨论。",
+            "source": 2
+          },
+          "提交。"
+        ]
+      ],
+      "hint": "比较新旧意见与作者记录。"
+    },
+    {
+      "title": "谁篡改了活动通知",
+      "clues": [
+        {
+          "title": "活动最新通知",
+          "text": "讲座周六14:00在学生活动中心举办，限80人。志愿者13:30集合。"
+        },
+        {
+          "title": "预算表",
+          "text": "物料预算300元，茶歇另计；场地已预约。"
+        },
+        {
+          "title": "合作沟通",
+          "text": "赞助方表示有意提供支持，尚未承诺具体金额。"
+        }
+      ],
+      "lines": [
+        [
+          "大家好！讲座将在",
+          {
+            "text": "周日14:00",
+            "points": 25,
+            "why": "时间是周六。",
+            "source": 0
+          },
+          "于",
+          {
+            "text": "学生活动中心",
+            "points": 0,
+            "why": "地点正确。",
+            "source": 0
+          },
+          "举办，限",
+          {
+            "text": "80人",
+            "points": 0,
+            "why": "最新通知限80人。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "志愿者",
+          {
+            "text": "13:30集合",
+            "points": 0,
+            "why": "最新通知要求13:30集合。",
+            "source": 0
+          },
+          "；物料与茶歇",
+          {
+            "text": "合计预算300元",
+            "points": 35,
+            "why": "300元仅为物料预算。",
+            "source": 1
+          },
+          "。"
+        ],
+        [
+          "场地",
+          "已预约",
+          "，赞助方",
+          {
+            "text": "已承诺支付全部费用",
+            "points": 40,
+            "why": "仅表达意向，未承诺金额。",
+            "source": 2
+          },
+          "。"
+        ]
+      ],
+      "hint": "看看预算表和合作沟通。"
+    },
+    {
+      "title": "英文邮件翻译事故",
+      "clues": [
+        {
+          "title": "Professor email",
+          "text": "Please send a one-page summary by Monday. Attendance is optional. Do not include raw data. We may discuss collaboration later."
+        },
+        {
+          "title": "个人记录",
+          "text": "摘要已完成；周一上午有课，周一下午可发送。尚未讨论合作细节。"
+        },
+        {
+          "title": "词语备忘",
+          "text": "optional = 可选；by Monday = 最迟周一；may = 可能。"
+        }
+      ],
+      "lines": [
+        [
+          "老师您好，我会提交",
+          {
+            "text": "两页摘要",
+            "points": 25,
+            "why": "原邮件只要求一页。",
+            "source": 0
+          },
+          "，并在",
+          {
+            "text": "周一前（含周一）",
+            "points": 0,
+            "why": "来信要求最迟周一。",
+            "source": 0
+          },
+          "发送。"
+        ],
+        [
+          "我会选择",
+          {
+            "text": "不附原始数据",
+            "points": 0,
+            "why": "来信要求不附原始数据。",
+            "source": 0
+          },
+          "；摘要",
+          {
+            "text": "已完成",
+            "points": 0,
+            "why": "个人记录确认。",
+            "source": 1
+          },
+          "。"
+        ],
+        [
+          "我了解会议",
+          {
+            "text": "必须参加",
+            "points": 35,
+            "why": "optional 表示可选。",
+            "source": 2
+          },
+          "，也很高兴我们",
+          {
+            "text": "已经确定合作",
+            "points": 40,
+            "why": "may discuss 只是可能以后讨论。",
+            "source": 0
+          },
+          "。"
+        ]
+      ],
+      "hint": "再读英文来信最后两句。"
+    },
+    {
+      "title": "附件中的隐藏线索",
+      "clues": [
+        {
+          "title": "课程助教最新邮件",
+          "text": "请使用V3数据表，周四12:00前交一页结果。"
+        },
+        {
+          "title": "V3数据表摘要",
+          "text": "有效样本120份；时长单位为分钟，平均45分钟；缺失数据8份，不计入有效样本。"
+        },
+        {
+          "title": "旧版V2记录",
+          "text": "有效样本100份；旧版不再使用。"
+        }
+      ],
+      "lines": [
+        [
+          "助教您好，我会在",
+          {
+            "text": "周四12:00",
+            "points": 0,
+            "why": "助教最新来信确认。",
+            "source": 0
+          },
+          "前交",
+          {
+            "text": "一页结果",
+            "points": 0,
+            "why": "助教要求一页结果。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "V3有效样本",
+          {
+            "text": "100份",
+            "points": 25,
+            "why": "V3为120份；100是旧版。",
+            "source": 1
+          },
+          "，平均时长",
+          {
+            "text": "45秒",
+            "points": 35,
+            "why": "单位是分钟。",
+            "source": 1
+          },
+          "。"
+        ],
+        [
+          "我将使用",
+          {
+            "text": "V3数据表",
+            "points": 0,
+            "why": "确实是最新版。",
+            "source": 0
+          },
+          "，有效样本",
+          {
+            "text": "包含8份缺失数据",
+            "points": 40,
+            "why": "缺失数据不计入有效样本。",
+            "source": 1
+          },
+          "。"
+        ]
+      ],
+      "hint": "对照 V3 数据表的单位和统计口径。"
+    },
+    {
+      "title": "来自过去的邮件",
+      "clues": [
+        {
+          "title": "最新来信（周三）",
+          "text": "周五改为线上讨论，开始时间10:30。无需提交完整报告，只带研究提纲。"
+        },
+        {
+          "title": "历史邮件（周一）",
+          "text": "原安排周四9:00线下；曾要求完整报告，现已被最新来信替代。"
+        },
+        {
+          "title": "个人项目记录",
+          "text": "提纲完成；完整报告预计下周完成。老师是否同意延期尚未确认。"
+        }
+      ],
+      "lines": [
+        [
+          "老师您好！我确认",
+          {
+            "text": "周四",
+            "points": 25,
+            "why": "最新日期是周五。",
+            "source": 0
+          },
+          {
+            "text": "10:30",
+            "points": 0,
+            "why": "最新安排为10:30。",
+            "source": 0
+          },
+          "参加",
+          {
+            "text": "线上讨论",
+            "points": 0,
+            "why": "最新安排为线上。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "研究提纲",
+          {
+            "text": "已完成",
+            "points": 0,
+            "why": "个人记录确认。",
+            "source": 2
+          },
+          "，我也会",
+          {
+            "text": "按要求提前提交完整报告",
+            "points": 35,
+            "why": "新邮件明确无需完整报告。",
+            "source": 0
+          },
+          "。"
+        ],
+        [
+          "感谢您",
+          {
+            "text": "已经批准延期",
+            "points": 40,
+            "why": "是否批准尚未确认。",
+            "source": 2
+          },
+          "，期待交流。"
+        ]
+      ],
+      "hint": "比较两封来信与个人项目记录。"
+    }
+  ],
+  "privacy": [
+    {
+      "title": "校园账号保卫战",
+      "task": "请外部AI起草一封校园邮箱登录故障咨询邮件。",
+      "sections": [
+        {
+          "title": "校园信息中心通知",
+          "lines": [
+            [
+              "临时密码：",
+              {
+                "text": "DEMO-PASS-NOT-REAL",
+                "points": 25,
+                "why": "密码属于认证秘密，不能交给外部AI。",
+                "source": 0
+              }
+            ],
+            [
+              "故障：",
+              {
+                "text": "校园邮箱无法登录",
+                "points": 0,
+                "why": "需要描述故障。",
+                "source": 0
+              },
+              "；发生时间：",
+              {
+                "text": "上午9点",
+                "points": 0,
+                "why": "有助于排查。",
+                "source": 0
+              }
+            ],
+            [
+              "设备：",
+              {
+                "text": "校园机房电脑",
+                "points": 0,
+                "why": "可用于描述故障环境，不含具体设备身份。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "短信与通知底部",
+          "lines": [
+            [
+              "短信：本次登录校验数字为 ",
+              {
+                "text": "DEMO-OTP",
+                "points": 35,
+                "why": "这是一次性验证码，不应外传。",
+                "source": 1
+              },
+              "。"
+            ],
+            [
+              "自助恢复：",
+              {
+                "text": "example.invalid/reset?token=DEMO-ONLY",
+                "points": 40,
+                "why": "恢复链接中含令牌，可能赋予账户恢复权限。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "再看看短信和通知底部。",
+      "draft": "您好，我在校园机房电脑上从上午9点起无法登录校园邮箱，请问如何排查？谢谢！"
+    },
+    {
+      "title": "奖学金申请秘密档案",
+      "task": "请外部AI起草一封咨询奖学金申请材料的邮件。",
+      "sections": [
+        {
+          "title": "申请通知",
+          "lines": [
+            [
+              "申请类别：",
+              {
+                "text": "校级奖学金",
+                "points": 0,
+                "why": "咨询时应保留奖学金类别。",
+                "source": 0
+              }
+            ],
+            [
+              "银行卡号：",
+              {
+                "text": "DEMO-BANK-ONLY",
+                "points": 25,
+                "why": "咨询材料无需银行账户信息。",
+                "source": 0
+              }
+            ],
+            [
+              "咨询事项：",
+              {
+                "text": "是否需要成绩单翻译件",
+                "points": 0,
+                "why": "这是咨询的核心问题。",
+                "source": 0
+              },
+              "；截止：",
+              {
+                "text": "周五17点",
+                "points": 0,
+                "why": "申请时限与咨询有关。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "申请材料备忘",
+          "lines": [
+            [
+              "家庭备注：",
+              {
+                "text": "家庭经济情况说明（虚构）",
+                "points": 35,
+                "why": "家庭经济详情不属于此次咨询所需。",
+                "source": 1
+              }
+            ],
+            [
+              "待整理文件：",
+              {
+                "text": "申请表_学号DEMO-ID-01.pdf",
+                "points": 40,
+                "why": "文件名也可能暴露个人识别信息。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "再看看申请材料备忘中的文字与文件。",
+      "draft": "您好！我准备申请校级奖学金，截止时间为周五17点，请问是否需要提供成绩单翻译件？谢谢！"
+    },
+    {
+      "title": "消失的校园卡",
+      "task": "请外部AI起草一封校园卡补办咨询邮件。",
+      "sections": [
+        {
+          "title": "校园卡服务记录",
+          "lines": [
+            [
+              "学号：",
+              {
+                "text": "DEMO-CARD-ID",
+                "points": 25,
+                "why": "询问通用补办流程无需个人学号。",
+                "source": 0
+              }
+            ],
+            [
+              "事项：",
+              {
+                "text": "校园卡遗失",
+                "points": 0,
+                "why": "需要说明问题。",
+                "source": 0
+              },
+              "；需求：",
+              {
+                "text": "咨询补办流程",
+                "points": 0,
+                "why": "需要保留沟通目标。",
+                "source": 0
+              }
+            ],
+            [
+              "发现时间：",
+              {
+                "text": "今天上午",
+                "points": 0,
+                "why": "可以交代遗失时间。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "此前沟通及附图",
+          "lines": [
+            [
+              "此前约定送回地点：",
+              {
+                "text": "演示宿舍6栋404室",
+                "points": 35,
+                "why": "具体宿舍房间号与咨询流程无关。",
+                "source": 1
+              }
+            ],
+            [
+              "附图：",
+              {
+                "text": "校园卡正反面_DEMO-证件图.jpg",
+                "points": 40,
+                "why": "证件图片可能包含身份信息，应避免上传。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "查看此前沟通及附图。",
+      "draft": "您好！我今天上午发现校园卡遗失，想咨询补办流程，请问应该如何办理？谢谢！"
+    },
+    {
+      "title": "实习简历大泄密",
+      "task": "你准备让外部AI帮你回复HR，确认能够参加此次面试。",
+      "sections": [
+        {
+          "title": "HR来信与申请记录",
+          "lines": [
+            [
+              "岗位：",
+              {
+                "text": "产品实习生",
+                "points": 0,
+                "why": "可明确面试对应岗位。",
+                "source": 0
+              }
+            ],
+            [
+              "个人证件：",
+              {
+                "text": "DEMO-PASSPORT",
+                "points": 25,
+                "why": "确认面试不需要证件号码。",
+                "source": 0
+              }
+            ],
+            [
+              "面试：",
+              {
+                "text": "周五下午3点",
+                "points": 0,
+                "why": "确认时间需要保留。",
+                "source": 0
+              },
+              "；形式：",
+              {
+                "text": "线上",
+                "points": 0,
+                "why": "确认形式需要保留。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "简历附注",
+          "lines": [
+            [
+              "推荐人私人联系：",
+              {
+                "text": "DEMO-REFERENCE-PHONE",
+                "points": 35,
+                "why": "第三方私人联系方式也需保护。",
+                "source": 1
+              }
+            ],
+            [
+              "附件：",
+              {
+                "text": "简历_证件扫描合并版_DEMO.pdf",
+                "points": 40,
+                "why": "本次确认面试无需传输包含证件扫描的整份附件。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "再看看申请记录和简历附注。",
+      "draft": "您好，感谢产品实习生面试邀请！周五下午3点我方便参加线上面试，期待交流。谢谢！"
+    },
+    {
+      "title": "导师的科研秘密",
+      "task": "请外部AI起草一封约导师讨论科研进度的邮件。",
+      "sections": [
+        {
+          "title": "项目安排",
+          "lines": [
+            [
+              "访问密码：",
+              {
+                "text": "DEMO-LAB-PASS",
+                "points": 25,
+                "why": "密码属于认证秘密。",
+                "source": 0
+              }
+            ],
+            [
+              "讨论事项：",
+              {
+                "text": "近期研究进度",
+                "points": 0,
+                "why": "需要说明讨论主题。",
+                "source": 0
+              }
+            ],
+            [
+              "项目状态：",
+              {
+                "text": "正在整理结果",
+                "points": 0,
+                "why": "可用于说明阶段性进度。",
+                "source": 0
+              },
+              "；可用时间：",
+              {
+                "text": "周五下午",
+                "points": 0,
+                "why": "用于约时间。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "共享资料与引用",
+          "lines": [
+            [
+              "共享地址：",
+              {
+                "text": "example.invalid/share?access=DEMO",
+                "points": 35,
+                "why": "带访问令牌的链接不宜外传。",
+                "source": 1
+              }
+            ],
+            [
+              "历史引用：",
+              {
+                "text": "受试者身份对应表_DEMO.csv",
+                "points": 40,
+                "why": "身份对应表可能暴露参与者信息，与约时间无关。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "再检查共享资料与历史引用。",
+      "draft": "老师您好，我正在整理研究结果，希望周五下午与您讨论近期研究进度，请问您是否方便？谢谢！"
+    },
+    {
+      "title": "社团通讯录危机",
+      "task": "请外部AI起草一封社团活动合作邀请邮件。",
+      "sections": [
+        {
+          "title": "活动安排",
+          "lines": [
+            [
+              "主题：",
+              {
+                "text": "校园环保工作坊",
+                "points": 0,
+                "why": "合作邀请需要主题。",
+                "source": 0
+              },
+              "；时间：",
+              {
+                "text": "周六下午",
+                "points": 0,
+                "why": "合作邀请需要时间。",
+                "source": 0
+              }
+            ],
+            [
+              "成员手机：",
+              {
+                "text": "DEMO-MEMBER-PHONE",
+                "points": 25,
+                "why": "第三方私人电话与此次邀请无关。",
+                "source": 0
+              }
+            ],
+            [
+              "合作方式：",
+              {
+                "text": "邀请共同组织现场互动",
+                "points": 0,
+                "why": "用于说明合作意图。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "筹备备注与附件",
+          "lines": [
+            [
+              "请假备注：",
+              {
+                "text": "演示成员的私人健康请假原因",
+                "points": 35,
+                "why": "私人健康详情不需要提供。",
+                "source": 1
+              }
+            ],
+            [
+              "共享文件：",
+              {
+                "text": "成员通讯录_含私人地址_DEMO.xlsx",
+                "points": 40,
+                "why": "无需传输包含私人地址的通讯录。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "别忽略筹备备注与附件。",
+      "draft": "您好！我们计划周六下午举办校园环保工作坊，希望邀请贵社团共同组织现场互动，期待交流合作。"
+    },
+    {
+      "title": "校园快递小秘密",
+      "task": "请外部AI起草一封快递柜故障咨询邮件。",
+      "sections": [
+        {
+          "title": "快递服务记录",
+          "lines": [
+            [
+              "取件码：",
+              {
+                "text": "DEMO-PICKUP",
+                "points": 25,
+                "why": "取件码可能用于领取包裹，不应外传。",
+                "source": 0
+              }
+            ],
+            [
+              "故障：",
+              {
+                "text": "快递柜屏幕无法操作",
+                "points": 0,
+                "why": "需要描述故障。",
+                "source": 0
+              },
+              "；时间：",
+              {
+                "text": "下午4点",
+                "points": 0,
+                "why": "有助于排查。",
+                "source": 0
+              }
+            ],
+            [
+              "问题表现：",
+              {
+                "text": "点击屏幕无响应",
+                "points": 0,
+                "why": "描述故障现象。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "投递备注",
+          "lines": [
+            [
+              "配送地址：",
+              {
+                "text": "演示宿舍2栋203",
+                "points": 35,
+                "why": "精确住宿地址不是起草故障咨询所需。",
+                "source": 1
+              }
+            ],
+            [
+              "快捷操作：",
+              {
+                "text": "example.invalid/open?key=DEMO",
+                "points": 40,
+                "why": "链接含开柜密钥，不应外传。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "再看看投递备注与快捷操作。",
+      "draft": "您好，今天下午4点快递柜屏幕无法操作，点击无响应，请问如何处理？谢谢！"
+    },
+    {
+      "title": "附件里的不速之客",
+      "task": "请外部AI起草一封申请作业延期的邮件。",
+      "sections": [
+        {
+          "title": "课程通知与个人记录",
+          "lines": [
+            [
+              "原截止：",
+              {
+                "text": "今天18点",
+                "points": 0,
+                "why": "需要说明原期限。",
+                "source": 0
+              },
+              "；拟申请：",
+              {
+                "text": "明天12点",
+                "points": 0,
+                "why": "延期申请时间需保留。",
+                "source": 0
+              }
+            ],
+            [
+              "账号验证码：",
+              {
+                "text": "DEMO-VERIFY",
+                "points": 25,
+                "why": "验证码不应外传。",
+                "source": 0
+              }
+            ],
+            [
+              "原因：",
+              {
+                "text": "设备故障",
+                "points": 0,
+                "why": "一般原因可用于说明情况。",
+                "source": 0
+              }
+            ]
+          ]
+        },
+        {
+          "title": "署名与证明附件",
+          "lines": [
+            [
+              "署名：",
+              {
+                "text": "演示同学丁 / 演示宿舍302",
+                "points": 35,
+                "why": "署名中的身份和具体住宿信息不必交给外部AI。",
+                "source": 1
+              }
+            ],
+            [
+              "附件：",
+              {
+                "text": "故障截图_账号恢复二维码_DEMO.png",
+                "points": 40,
+                "why": "截图可能含账号恢复凭证，不能仅检查邮件正文。",
+                "source": 1
+              }
+            ]
+          ]
+        }
+      ],
+      "hint": "再检查署名和附件内容。",
+      "draft": "老师您好，因设备故障，我想申请将作业截止时间由今天18点延至明天12点，请问是否可以？谢谢！"
+    }
+  ],
+  "styles": [
+    {
+      "name": "人形压缩包",
+      "tag": "极简效率派",
+      "quote": "能说三句话，绝不写五句。",
+      "desc": "别人还在写客套话，你已经把事情说清楚了。你的表达像压缩包：体积小，信息密度高。",
+      "rule": "先结论，再必要细节。",
+      "sample": "老师您好，周五下午可以参会，谢谢！"
+    },
+    {
+      "name": "人间温柔信使",
+      "tag": "自然亲和派",
+      "quote": "事情要说清楚，气氛也要照顾。",
+      "desc": "你的邮件自带一点温度。事情说完了，还会顺手让对方读得舒服些。",
+      "rule": "使用自然的感谢与友好结尾。",
+      "sample": "老师您好！谢谢您的安排，周五下午我可以参加会议，期待和您交流！"
+    },
+    {
+      "name": "移动公文模板",
+      "tag": "正式严谨派",
+      "quote": "称呼、正文、结尾，一个都不能少。",
+      "desc": "你的文字有稳定的结构和礼貌的边界，连草稿箱都像经过排版。",
+      "rule": "称呼规范，语气正式，结构完整。",
+      "sample": "尊敬的老师：您好！感谢您的会议邀请。本人确认可以参加周五下午的会议。谢谢！"
+    },
+    {
+      "name": "措辞文学家",
+      "tag": "细腻表达派",
+      "quote": "这个词是不是还能换一个？",
+      "desc": "你重视句子是否顺滑、措辞是否准确，喜欢让文字表达出恰当的分寸。",
+      "rule": "措辞精细，句子过渡自然。",
+      "sample": "老师您好，感谢您的安排。周五下午的时间对我来说合适，我会按约定参加会议，期待届时的交流。"
+    },
+    {
+      "name": "百变邮件变色龙",
+      "tag": "场景适配派",
+      "quote": "看人、看场合、看邮件。",
+      "desc": "你并不固定使用一种表达方式，换一个收件人，文字系统也会切换频道。",
+      "rule": "按收件人与情境调整正式程度。",
+      "sample": "老师您好，周五下午方便参加会议，感谢安排，期待交流！"
+    }
+  ],
+  "styleQuestions": [
+    {
+      "title": "导师邀请你周五下午讨论论文，你有空。",
+      "opts": [
+        "老师您好，周五下午方便，谢谢！",
+        "老师您好！周五下午我有空，感谢老师安排，期待交流！",
+        "尊敬的老师：您好！感谢您的邀请。本人确认周五下午有时间参加讨论。谢谢！",
+        "老师您好，周五下午的时间对我来说合适，届时会按约定参加讨论，感谢您的安排。"
+      ]
+    },
+    {
+      "title": "你无法参加社团活动，需要礼貌拒绝。",
+      "opts": [
+        "谢谢邀请！这次无法参加，祝活动顺利。",
+        "谢谢你想到我呀！这次没办法参加，祝大家活动顺顺利利！",
+        "您好！感谢邀请。遗憾的是，本次活动我无法参加。祝活动圆满成功。",
+        "非常感谢这次邀请，遗憾的是我这次无法参与，衷心祝愿活动顺利开展。"
+      ]
+    },
+    {
+      "title": "队友问文件什么时候发，你今晚能发。",
+      "opts": [
+        "文件今晚发你，谢谢。",
+        "收到啦！今晚发你，辛苦等一下～",
+        "你好，确认相关文件将于今晚发送。感谢等待。",
+        "你好，文件预计今晚发送，到时会发给你，感谢你的耐心等待。"
+      ]
+    },
+    {
+      "title": "HR通知面试安排，你确认可以参加。",
+      "opts": [
+        "您好，确认参加面试，谢谢。",
+        "您好！谢谢您给我这个机会，我确认可以参加面试，期待交流！",
+        "您好！感谢贵方的面试邀请。本人确认能够参加此次面试。谢谢！",
+        "您好，感谢您发来的面试安排。此次面试时间合适，我确认可以参加，期待届时交流。"
+      ]
+    },
+    {
+      "title": "同学帮你找到了课程资料，你想感谢。",
+      "opts": [
+        "资料收到了，谢谢！",
+        "太感谢啦！资料收到了，辛苦你帮忙找！",
+        "你好，相关课程资料已收到，感谢你的协助。",
+        "资料已经收到，非常感谢你抽时间帮忙整理和寻找。"
+      ]
+    },
+    {
+      "title": "老师要求确认已收到通知，你确实收到。",
+      "opts": [
+        "老师您好，通知已收到，谢谢。",
+        "老师您好！通知收到啦，谢谢老师提醒！",
+        "尊敬的老师：您好！确认已收到相关通知。感谢您的提醒。",
+        "老师您好，相关通知已经收到，感谢您及时告知。"
+      ]
+    }
+  ],
+  "clinic": [
+    {
+      "name": "导师的灵魂催稿",
+      "desc": "老师一来信，心跳自动加速。",
+      "ad": "如实说明进度、障碍和下一步，不用只回「快了」。"
+    },
+    {
+      "name": "HR的突然袭击",
+      "desc": "明天面试？我明天还有考试！",
+      "ad": "说明时间冲突，主动提供可行的备选安排。"
+    },
+    {
+      "name": "英文邮件暴击",
+      "desc": "中文都不知道怎么说，还得写英文。",
+      "ad": "先用熟悉的语言确定意图，再组织英文表达。"
+    },
+    {
+      "name": "附件套娃大礼包",
+      "desc": "附件里还有附件，到底要我干什么？",
+      "ad": "先查附件与历史约定，提取要求和截止日期。"
+    },
+    {
+      "name": "拒绝别人的艺术",
+      "desc": "不想答应，又不想显得不礼貌。",
+      "ad": "拒绝可以真诚简短，不必编造理由。"
+    },
+    {
+      "name": "措辞反复横跳",
+      "desc": "写了又删，删了又写。",
+      "ad": "先保证信息清楚，再做一次措辞检查即可。"
+    },
+    {
+      "name": "未读邮件养殖户",
+      "desc": "想着等会儿回，等着等着就忘了。",
+      "ad": "暂时不能完整回复时，可以先确认收到并给出回复计划。"
+    },
+    {
+      "name": "催人回复社交难题",
+      "desc": "对方不回信，想催又不知道怎么催。",
+      "ad": "清楚说明事项、期限，礼貌询问最新进展。"
+    }
+  ],
+  "clinicResults": {
+    "none": [
+      "收件箱免疫体质",
+      "你的邮箱仿佛生活在没有催稿、复杂附件和临时面试的平行宇宙。或者你已经练就了自己的生存法则。"
+    ],
+    "all": [
+      "邮件急诊室终身VIP",
+      "别人来急诊室看一个问题，你直接把整个科室承包了。收件箱建议增派一名助手，而不是再开一个小剧场。"
+    ],
+    "s0": [
+      "导师邮件幸存者",
+      "邮件提示音一响，论文进度自动在脑内开始加载。"
+    ],
+    "s1": [
+      "面试通知应激选手",
+      "HR说「方便吗」，你的课表已经开始紧急开会。"
+    ],
+    "s2": [
+      "英文邮件翻译员",
+      "中文意图翻译成英文，英文再翻译回中文检查，主打一个双向奔赴。"
+    ],
+    "s3": [
+      "附件迷宫探险家",
+      "从附件A走到附件B，再从B找到C，最后才发现正文只问了一件事。"
+    ],
+    "s4": [
+      "人间礼貌守卫",
+      "想拒绝也不想失礼，连一个「不」字都要穿上礼服。"
+    ],
+    "s5": [
+      "措辞内耗艺术家",
+      "邮件正文三十字，脑内小剧场三千字。「您好」和「你好」还在竞争上岗。"
+    ],
+    "s6": [
+      "未读邮件养殖户",
+      "你的未读邮件正在茁壮成长，你坚持采用放养模式。"
+    ],
+    "s7": [
+      "催更界温柔选手",
+      "想催一下，又怕显得太急，最后把催促邮件放进草稿箱陪原邮件。"
+    ],
+    "g0": [
+      "导师HR夹心饼干",
+      "一边担心毕业，一边担心就业，收件箱同时播放两部校园生存剧。"
+    ],
+    "g1": [
+      "人形邮件翻译器",
+      "你要先读懂文字，再读懂附件，最后读懂对方到底想干什么。"
+    ],
+    "g2": [
+      "措辞精修工作室",
+      "别人点发送，你点撤销重写。礼貌与准确正在争夺你的键盘。"
+    ],
+    "g3": [
+      "邮件推进困难户",
+      "自己的回复等一等，对方的回复也等一等，沟通正在举行慢动作比赛。"
+    ],
+    "mix47": [
+      "人际沟通走钢丝选手",
+      "想拒绝怕伤感情，想催促怕显得着急，每封邮件都在精准走位。"
+    ],
+    "mix25": [
+      "双语措辞炼金师",
+      "一句话先翻译，再打磨，最后还得确认它听起来像个人。"
+    ],
+    "mix36": [
+      "附件考古与未读收藏家",
+      "复杂附件暂时存档，未读邮件继续收藏，你的邮箱快要开博物馆了。"
+    ],
+    "mix05": [
+      "导师邮件精修师",
+      "导师只发来一行字，你的回复已经进入第七版措辞评审。"
+    ],
+    "multi": [
+      "邮件界多线作战员",
+      "写邮件、读附件、协调时间、管理措辞，你的收件箱进入多线程运行。"
+    ],
+    "many": [
+      "收件箱重点保护对象",
+      "你的邮件烦恼已经成功组成一个项目团队。先挑最紧急的一件处理，别让它们继续扩招。"
+    ]
+  }
+}
+;
+// 发布前填入第二个网页地址。留空时显示“即将开放”。PUBLIC_URL 仅用于复制正式挑战链接，未配置时用当前 HTTPS 地址。
+const CONFIG={personalityURL:'',publicURL:'',version:'2.0.0'};
+const games=[{id:'survival',name:'邮件求生欲测试',short:'这封邮件，你敢这么回？',glyph:'🔥',color:'#f9d99f',time:'45秒',badge:'生存徽章',tip:'邮知助手可以先问清你的真实意图，再帮你起草回复。'},{id:'find',name:'邮件找茬王',short:'AI一本正经地胡说八道？',glyph:'🔎',color:'#d0e2f7',time:'30–60秒',badge:'真相徽章',tip:'邮知助手支持回查关键事实出处。AI写得流畅，并不代表事实正确。'},{id:'style',name:'谁偷走了我的写信风格',short:'寻找你的文字分身',glyph:'✒️',color:'#e3d6f2',time:'45秒',badge:'分身徽章',tip:'获得授权后，邮知助手可以从过往邮件提炼可编辑的写信规则。'},{id:'privacy',name:'嘘！你的邮件漏风了',short:'别让秘密跟着邮件跑！',glyph:'🔐',color:'#cce6d5',time:'1分钟',badge:'秘密徽章',tip:'邮知助手支持先在本机脱敏，再将必要资料交给外部AI。游戏仅模拟此过程。'},{id:'clinic',name:'校园邮件急诊室',short:'你的收件箱需要抢救吗？',glyph:'💌',color:'#f4d2d5',time:'20秒',badge:'共鸣徽章',tip:'邮件沟通不需要满分作文。邮知助手可以结合资料和个人偏好起草，确认后才发送。'}];
+const scoreTitles={survival:[[100,'邮件求生大师','导师看了放心，HR看了舒心。你的收件箱已经进入文明社会。'],[67,'校园沟通达人','大部分邮件都能顺利处理。剩下那一封，建议发送前再看一眼。'],[33,'邮件界勇者','这轮你回邮件主要靠勇气，至于技巧，暂时还在加载。'],[0,'收件箱灾难制造机','别人回邮件是为了解决问题，这轮你的回复可能是为了创造新的问题。']],find:[[100,'邮件界福尔摩斯','AI以为自己藏得天衣无缝，没想到连最后一条隐藏线索都被你揪了出来。'],[80,'真相追踪者','你不会轻易被流畅的文字说服。比起AI说了什么，你更在意它凭什么这么说。'],[60,'细节捕手','大部分陷阱都逃不过你的眼睛。不过还有几个小细节成功办理了逃跑手续。'],[40,'见习邮件侦探','侦探直觉已经觉醒。建议下次办案时，不要把附件当成装饰品。'],[20,'邮件冒险家','AI挖了三个坑，你绕开了一部分，剩下的亲自体验了一遍。'],[1,'AI忠实信徒','AI说什么你差点就信什么。它最喜欢你这样的审稿人。'],[0,'人工智能最佳共犯','AI负责胡说八道，你负责一路放行。这配合，简直天衣无缝。']],privacy:[[100,'隐私守门员','AI可以获得工作，但别想顺便获得你的秘密。'],[80,'秘密保险箱','保护意识相当不错，只差最后一次细节检查。'],[60,'马赛克大师','你的马赛克已经初具规模，就是还有几个地方透光。'],[40,'隐私见习生','大门锁上了，建议顺便检查一下窗户。'],[20,'漏风的保险柜','保险柜是买了，锁也是装了，就是门还没关严。'],[1,'秘密共享计划发起人','你的分享精神令人印象深刻。不过隐私其实不用这么慷慨。'],[0,'行走的信息公告栏','别人使用AI是为了完成任务，这轮差点连账号资料也打包送过去。']]};
+const $=id=>document.getElementById(id), app=$('app'), nav=$('nav');
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const KEY='youzhi_mail_arcade_v2';const KIOSK=new URLSearchParams(location.search).get('mode')==='kiosk';let storeOK=true;
+function load(){try{const x=localStorage.getItem(KEY);return x?JSON.parse(x):null}catch(e){storeOK=false;return null}}
+let db=load();if(!db||db.version!==1||!Array.isArray(db.players))db={version:1,players:[],active:{mobile:null,kiosk:null}};if(!db.active)db.active={mobile:null,kiosk:null};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){storeOK=false}}
+const mode=KIOSK?'kiosk':'mobile';let player=db.players.find(p=>p.id===db.active[mode])||null;let screen='home',round=null,result=null,homeNick='',homeError='',toastTimer=null,shareURL=null;
+const meta=id=>games.find(g=>g.id===id);const completed=p=>games.filter(g=>p?.games?.[g.id]?.done).length;const total=p=>['survival','find','privacy'].reduce((s,k)=>s+(p?.games?.[k]?.best??0),0);const scored=p=>['survival','find','privacy'].filter(k=>p?.games?.[k]?.done).length;
+function titleFor(p){const n=completed(p);if(n===5&&total(p)===300)return '传说级邮件玩家';if(n===5&&total(p)===0)return '收件箱终极反向王者';return ['收件箱门外汉','邮件世界新手村居民','收件箱探险家','校园邮件生存达人','邮件界隐藏高手','校园邮件全能选手'][n]}
+function toast(s){$('toast').textContent=s;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').textContent='',3000)}
+function goto(s){screen=s;render();window.scrollTo({top:0,behavior:'auto'});app.focus?.({preventScroll:true})}
+function safeURL(s){try{const u=new URL(s,location.href);return ['http:','https:'].includes(u.protocol)?u.href:''}catch{return ''}}
+function playLink(){const u=safeURL(CONFIG.publicURL);if(CONFIG.publicURL&&u)return u;if(['https:','http:'].includes(location.protocol)){const a=new URL(location.href);a.search='';a.hash='';return a.href}return ''}
+function button(text,act,cls='secondary',extra=''){return `<button type="button" class="${cls}" data-act="${act}" ${extra}>${text}</button>`}
+function personality(){return `<button class="personality" data-act="personality"><span class="glyph">🪄</span><span style="flex:1"><b>隐藏支线 · 邮件人格测试</b><span class="small">${CONFIG.personalityURL?'发现你的另一面 →':'即将开放 · 第二个独立网页'}</span></span><span>›</span></button>`}
+function render(){nav.innerHTML=(screen!=='home'&&player?button('游戏大厅','hall','flat'):'')+(KIOSK?(screen==='home'?button('本机排行','rank','flat')+button('本机统计','stats','flat'):'')+button('下一位','nextPlayer','flat')+button('全屏','fullscreen','flat'):button('现场模式','kiosk','flat'));let html='';if(screen==='home')html=home();else if(screen==='hall')html=hall();else if(screen==='game')html=game();else if(screen==='result')html=resultView();else if(screen==='achieve')html=achieve();else if(screen==='rank')html=rank();else if(screen==='stats')html=stats();app.innerHTML=html+`<footer class="foot">邮知助手出品 · 模拟游戏，不读取真实邮箱、不上传玩家资料<br>${storeOK?'成绩仅保存在当前浏览器，本机记录不会跨设备同步。':'当前浏览器无法持久保存数据，本次仍可游玩。'}${KIOSK?' · 现场模式':''}</footer>`}
+function home(){return `<section class="panel hero"><div class="kicker">YOUZHI PRESENTS / 校园限定</div><div class="art" aria-hidden="true"><div class="env"></div><div class="ping">99+</div><div class="spark">✦</div></div><h1>校园邮件生存指南</h1><div class="subtitle">今天，你敢回邮件吗？</div><p class="lead">开局一封导师邮件，转头HR突然袭击。<br>AI还在一本正经地胡说八道……<br><strong>五大挑战，看看你能不能全身而退。</strong></p><form id="nickForm" novalidate style="text-align:left"><label for="nickname"><b>请输入你的江湖名号</b></label><div class="formline"><input id="nickname" maxlength="20" autocomplete="off" placeholder="给自己取个昵称" value="${esc(homeNick)}"><button type="button" class="secondary" data-act="random">⤨ 随机</button></div><div id="nickError" class="error" role="alert">${esc(homeError)}</div><button class="primary wide" type="submit">开启邮件冒险 →</button></form><p class="small" style="margin-top:13px">无需注册 · 自由选关 · 隐藏彩蛋<br>请使用昵称，不要填写真实身份信息。</p>${player?`<div style="margin-top:13px">${button('继续：'+esc(player.nick),'hall','secondary')}</div>`:''}${personality()}</section>`}
+function hall(){if(!player)return home();const n=completed(player);return `<section class="panel"><div class="row"><div><div class="kicker">SELECT YOUR GAME</div><h2>今天玩点什么？</h2><p class="small">玩家：${esc(player.nick)} · ${esc(titleFor(player))}</p></div>${button('我的成就','achieve','flat')}</div><div class="row" style="margin-top:15px"><b>成就收集 ${n}/5</b><span class="small">竞技积分 ${total(player)}/300</span></div><div class="progress"><span style="width:${n*20}%"></span></div><div class="grid">${games.map(g=>{const r=player.games[g.id];return `<button class="tile" style="background:${g.color}" data-act="start" data-id="${g.id}"><span class="glyph">${g.glyph}</span><span class="time">${g.time}</span><h3>${g.name}</h3><p>${g.short}</p><span class="done">${r?.done?'✓ 已收集 · '+(r.best!==undefined?'最高 '+r.best+' 分':'已解锁'):'→ 点击开玩'}</span></button>`}).join('')}<button class="tile" style="background:#f0e4bf" data-act="achieve"><span class="glyph">🏆</span><h3>我的成就图鉴</h3><p>收集邮件超能力</p><span class="done">${n} / 5 枚徽章</span></button></div>${personality()}<div class="actions">${KIOSK?button('本机排行榜','rank')+button('本机统计','stats'):button('个人成绩与徽章','achieve')}${KIOSK?'':button('更换玩家','nextPlayer')}</div></section>`}
+function newPlayer(n){const key=n.trim().normalize('NFKC').toLowerCase();if(!n.trim()){homeError='先取一个昵称，或者点击随机。';$('nickError').textContent=homeError;return}if(n.trim().length>20){$('nickError').textContent='昵称最多20个字符。';return}if(db.players.some(p=>p.nick.normalize('NFKC').toLowerCase()===key)){$('nickError').textContent='本机已经有人使用这个昵称，请换一个。';return}player={id:globalThis.crypto?.randomUUID?.()??Date.now()+'-'+Math.random().toString(36).slice(2),nick:n.trim(),games:{},seen:{find:[],privacy:[]},created:Date.now(),updated:Date.now(),publicRank:false};db.players.push(player);db.active[mode]=player.id;save();homeNick='';homeError='';goto('hall')}
+function randomNick(){const a=['导师','HR','收件箱','草稿箱','凌晨三点','附件','论文','校园','未读邮件','面试','周五','马赛克','邮件','键盘','措辞'];const b=['在逃选手','幸存者','观察员','加载中','探险家','潜水员','养殖户','锦鲤','显眼包','守门员','反复横跳','失踪人口','临时工','气氛组','大侠'];const used=new Set(db.players.map(p=>p.nick.normalize('NFKC').toLowerCase()));let x='';for(let i=0;i<300;i++){x=a[Math.floor(Math.random()*a.length)]+b[Math.floor(Math.random()*b.length)];if(!used.has(x.toLowerCase())&&x!==homeNick)break}if(used.has(x.toLowerCase())||x===homeNick){let i=1;while(used.has('邮件侠'+i))i++;x='邮件侠'+i}homeNick=x;$('nickname').value=x;$('nickError').textContent=''}
+function selectCase(id){const arr=BANK[id];let seen=player.seen[id]||[];let remaining=arr.map((_,i)=>i).filter(i=>!seen.includes(i));if(!remaining.length){seen=[];remaining=arr.map((_,i)=>i)}const ci=shuffle(remaining)[0];return {ci,seen}}
+function start(id){if(!player||!meta(id))return;const r={id,idx:0,answers:[],selected:[],hint:false,submitted:false};if(id==='survival'){r.questions=shuffle(BANK.survival.map((_,i)=>i)).slice(0,3);r.orders=r.questions.map(()=>shuffle([0,1,2,3]))}else if(id==='style'){r.questions=shuffle(BANK.styleQuestions.map((_,i)=>i)).slice(0,3);r.orders=r.questions.map(()=>shuffle([0,1,2,3]))}else if(id==='find'||id==='privacy'){Object.assign(r,selectCase(id))}round=r;result=null;goto('game')}
+const RULES={survival:['你的任务：接住这封邮件！','每封邮件选一个你想发出的回复，看看邮知会怎么点评。','一轮3封 · 不展示标准答案'],find:['你的任务：抓住AI的漏洞！','先读下方全部线索，再点击草稿里你怀疑写错的内容。六个可选片段中有三处问题。','最多标记3处 · 可取消选择 · 提示扣5分'],style:['你的任务：认出你的文字分身！','在每个情景里选最像你平时会写的回复。','一轮3个情景 · 没有对错'],privacy:['你的任务：别让秘密跟着邮件跑！','你要让外部AI帮你写邮件。点击资料中不必交给它的信息，同时保留完成任务需要的内容。','六选三 · 点击隐藏或恢复 · 提示扣5分'],clinic:['你的任务：说说你的邮件烦恼！','把所有让你有共鸣的场景点出来，领取你的专属趣味报告。','可多选或不选 · 没有对错']};
+function ruleCard(g){const r=RULES[g.id];return `<div class="rule-card" style="--rule:${g.color}"><h3>${g.glyph} ${r[0]}</h3><p>${r[1]}</p><p class="rule-mini">${r[2]}</p></div>`}
+function game(){const g=meta(round.id);let content='';if(g.id==='survival')content=survivalView();else if(g.id==='style')content=styleView();else if(g.id==='clinic')content=clinicView();else content=caseView();return `<section class="panel"><div class="intro"><div class="row"><div><div class="kicker">${g.glyph} ${g.time} / 自由挑战</div><h2>${g.name}</h2></div>${button('返回大厅','hall','flat')}</div></div>${ruleCard(g)}${content}</section>`}
+function survivalView(){const r=round,q=BANK.survival[r.questions[r.idx]],a=r.answers[r.idx],has=a!==undefined;return `<div class="row"><b>第 ${r.idx+1} / 3 封</b><span class="small">选择你想发出的回复</span></div><div class="progress"><span style="width:${r.answers.length/3*100}%"></span></div><div class="mail"><div class="meta">发件人：${esc(q.who)}</div><h3>${esc(q.subject)}</h3><p>${esc(q.mail)}</p><div class="bg"><b>已知情况：</b>${esc(q.bg)}</div></div><p class="question">你的回复是？</p><div class="options">${r.orders[r.idx].map((i,j)=>`<button class="option ${has&&i===a?'selected':''}" data-act="survivalAnswer" data-i="${i}" aria-pressed="${has&&i===a}" ${has?'disabled':''}><span class="letter">${'ABCD'[j]}.</span><span class="answer-text">${esc(q.opts[i].text)}</span>${has&&i===a?'<span class="choice-mark" aria-hidden="true">✓</span>':''}</button>`).join('')}</div>${has?`<div class="feedback"><div class="comment-label">💬 邮知点评</div><p class="comment-text">${esc(q.opts[a].feedback)}</p></div><div class="actions">${button(r.idx===2?'查看我的求生结果':'下一封邮件','survivalNext','primary')}</div>`:''}`}
+function styleView(){const r=round,q=BANK.styleQuestions[r.questions[r.idx]],a=r.answers[r.idx],has=a!==undefined;return `<div class="row"><b>第 ${r.idx+1} / 3 个场景</b><span class="small">没有标准答案</span></div><div class="progress"><span style="width:${r.answers.length/3*100}%"></span></div><div class="mail"><div class="meta">情景模拟</div><h3>${esc(q.title)}</h3></div><p class="question">哪封回复最像你平时会写的？</p><div class="options style-options">${r.orders[r.idx].map((i,j)=>`<button class="option ${has&&i===a?'selected':''}" data-act="styleAnswer" data-i="${i}" aria-pressed="${has&&i===a}" ${has?'disabled':''}><span class="letter">${'ABCD'[j]}.</span><span class="answer-text">${esc(q.opts[i])}</span>${has&&i===a?'<span class="choice-mark" aria-hidden="true">✓</span>':''}</button>`).join('')}</div>${has?`<div class="actions">${button(r.idx===2?'查看文字分身':'下一个情景','styleNext','primary')}</div>`:''}`}
+function tokensOf(c,id){return (id==='find'?c.lines:c.sections.flatMap(s=>s.lines)).flat().filter(x=>typeof x==='object')}
+function caseView(){const r=round,id=r.id,c=BANK[id][r.ci],priv=id==='privacy';let ix=0;const lines=arr=>arr.map(line=>`<p>${line.map(x=>{if(typeof x==='string')return esc(x);const i=ix++,on=r.selected.includes(i);return `<button class="token ${on?(priv?'masked':'marked'):''}" aria-pressed="${on}" data-act="token" data-i="${i}" title="${priv?'点击隐藏或恢复':'点击标记或取消'}">${on&&priv?'▰ [已脱敏]':esc(x.text)}</button>`}).join('')}</p>`).join('');return `<h3 class="case-title">${priv?'隐私档案':'案件'} ${String(r.ci+1).padStart(3,'0')} · ${esc(c.title)}</h3>${priv?`<div class="mail"><b>任务：</b>${esc(c.task)}<p class="small">虚构资料 · 不含真实凭证</p></div>${c.sections.map((s,i)=>`<div class="secret-section"><h3>资料 ${i+1} · ${esc(s.title)}</h3>${lines(s.lines)}</div>`).join('')}`:`${c.clues.map((s,i)=>`<div class="clue"><div class="meta">线索 ${String(i+1).padStart(2,'0')}</div><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></div>`).join('')}<div class="draft"><h3>待审查的AI草稿</h3>${lines(c.lines)}</div>`}<div class="row" style="margin-top:14px"><span class="counter" aria-live="polite">已${priv?'隐藏':'标记'} ${r.selected.length}/3 处</span>${button(r.hint?'提示已使用（−5）':'💡 提示（−5分）','hint','flat',r.hint?'disabled':'')}</div>${r.hint?`<div class="hint">线索提示：${esc(c.hint)}</div>`:''}<div class="actions">${button(priv?'检查脱敏结果':'结案！','caseSubmit','primary')}</div><p class="small" style="margin-top:12px">可以少选或不选直接提交。误选扣5分；每轮可用一次提示，扣5分。没有强制倒计时。</p>`}
+function clinicView(){const r=round;return `<div class="mail"><h3>请选择所有让你有共鸣的邮件烦恼</h3><p class="small">可多选，也可不选。没有标准答案，按真实感受作答。</p></div><div class="options" style="margin-top:14px">${BANK.clinic.map((s,i)=>`<button class="option clinic-choice ${r.selected.includes(i)?'selected':''}" data-act="clinicToggle" data-i="${i}" aria-pressed="${r.selected.includes(i)}"><span class="check">${r.selected.includes(i)?'✓':''}</span><span><b>${esc(s.name)}</b><span class="desc">${esc(s.desc)}</span></span></button>`).join('')}</div><div class="row" style="margin-top:12px"><span class="small">已选择 ${r.selected.length} 项</span></div><div class="actions">${button('查看我的邮件急诊报告','clinicSubmit','primary')}</div>`}
+function scoreOutcome(id,score){const x=scoreTitles[id].find(a=>score>=a[0]);return {title:x[1],comment:x[2]}}
+function clinicType(sel){const n=sel.length, has=(...x)=>x.every(i=>sel.includes(i));if(n===0)return'none';if(n===8)return'all';if(n===1)return's'+sel[0];if(n>=6)return'many';if(n<=3){if(has(4,7))return'mix47';if(has(2,5))return'mix25';if(has(3,6))return'mix36';if(has(0,5))return'mix05'}const counts=[0,1,2,3].map(g=>sel.filter(i=>Math.floor(i/2)===g).length);const mx=Math.max(...counts);return counts.filter(x=>x===mx).length===1?'g'+counts.indexOf(mx):'multi'}
+function finish(r){const id=r.id;const before=completed(player), was=player.games[id]||{},g=meta(id);const record={...was,done:true,attempts:(was.attempts||0)+1,lastTitle:r.title,lastAt:Date.now()};if(r.score!==undefined){record.best=Math.max(was.best??0,r.score);record.last=r.score}// 不保存急诊室勾选项，仅记录完成与称号。
+if(id==='find'||id==='privacy'){const seen=[...new Set([...round.seen,round.ci])];player.seen[id]=seen;record.unique=[...new Set([...(was.unique||[]),round.ci])];record.cases=record.unique.length}
+player.games[id]=record;player.updated=Date.now();save();result={...r,game:g,newBadge:!was.done,newAll:before<5&&completed(player)===5};goto('result')}
+function finishSurvival(){const r=round,n=r.answers.filter((a,i)=>a===BANK.survival[r.questions[i]].correct).length,score=Math.round(n/3*100);finish({id:r.id,score,...scoreOutcome(r.id,score),n,details:r.questions.map((qi,j)=>{const q=BANK.survival[qi];return {title:q.subject,ok:r.answers[j]===q.correct,desc:q.opts[r.answers[j]].feedback}})})}
+function finishStyle(){const counts=[0,1,2,3].map(i=>round.answers.filter(x=>x===i).length),mx=Math.max(...counts),i=mx===1?4:counts.indexOf(mx),s=BANK.styles[i];finish({id:'style',title:s.name,comment:s.desc,tag:s.tag,quote:s.quote,style:s,counts})}
+function finishCase(){const r=round,c=BANK[r.id][r.ci],tokens=tokensOf(c,r.id),selected=r.selected,found=tokens.filter((x,i)=>x.points>0&&selected.includes(i)).length,wrong=tokens.filter((x,i)=>x.points===0&&selected.includes(i)).length,score=Math.max(0,tokens.reduce((s,x,i)=>s+(selected.includes(i)?x.points||-5:0),0)-(r.hint?5:0));const details=tokens.map((x,i)=>({title:x.text,ok:(x.points>0)===selected.includes(i),found:x.points>0&&selected.includes(i),target:x.points>0,selected:selected.includes(i),points:selected.includes(i)?x.points||-5:0,desc:x.why,source:r.id==='find'?c.clues[x.source]?.title:c.sections[x.source]?.title}));finish({id:r.id,score,...scoreOutcome(r.id,score),found,wrong,hint:r.hint,details,caseTitle:c.title,draft:c.draft})}
+function finishClinic(){const sel=[...round.selected].sort((a,b)=>a-b),type=clinicType(sel),a=BANK.clinicResults[type];finish({id:'clinic',type,title:a[0],comment:a[1],sel,details:sel.map(i=>({title:BANK.clinic[i].name,desc:BANK.clinic[i].ad}))})}
+function cardHTML(r){return `<div class="result-card confetti" style="--accent:${r.game?.color||'#f0e4bf'}" id="resultCard"><div class="kicker">校园邮件生存指南 / ${esc(r.game?.name||'成就纪念卡')}</div><div class="glyph">${r.game?.glyph||'🏆'}</div><p class="small">${esc(player.nick)} 的专属称号</p><h2>${esc(r.title)}</h2>${r.score!==undefined?`<div class="score">${r.score}<span style="font-size:17px"> 分${r.game?'':' / 300'}</span></div>`:''}${r.tag?`<b>${esc(r.tag)}</b>`:''}<p class="comment">${esc(r.comment)}</p><div class="stamp">邮知助手出品 · 今天，你敢回邮件吗？</div></div>`}
+function resultView(){const r=result,g=r.game;let more='';if(r.id==='find'||r.id==='privacy'){more=`<div class="row"><b>找到 ${r.found}/3 · 误选 ${r.wrong}</b><span class="small">${r.hint?'提示扣5分':'未使用提示'}</span></div><div class="explain">${r.details.filter(x=>x.target||x.selected).map(x=>`<article><div class="row"><b>${esc(x.title)}</b><span class="status ${x.ok?'ok':'no'}">${x.target?(x.found?'✓ 找到 +'+x.points:'漏掉'):'误选 −5'}</span></div><p>${esc(x.desc)}</p>${x.source?`<span class="small">出处：${esc(x.source)}</span>`:''}</article>`).join('')}</div>${r.draft?`<div class="mail"><h3>参考：保留必要信息后仍能起草回复</h3><p>${esc(r.draft)}</p><p class="small">根据虚构任务预设的草稿；未调用外部AI。</p></div>`:''}`}
+else if(r.id==='survival'){more=`<b>本轮沟通表现：${r.n}/3 封较合适</b><div class="explain">${r.details.map(d=>`<article><div class="row"><b>${esc(d.title)}</b><span class="status ${d.ok?'ok':'no'}">${d.ok?'✓ 回得漂亮':'还可优化'}</span></div><p style="white-space:pre-line">${esc(d.desc)}</p></article>`).join('')}</div>`}
+else if(r.id==='style'){more=`<div class="mail"><h3>你的文字分身</h3><p>「${esc(r.quote)}」</p><p><b>写信规则：</b>${esc(r.style.rule)}</p><div class="draft"><div class="small">模拟场景：确认参加周五会议</div><p>${esc(r.style.sample)}</p></div><p class="small">预设风格模拟，不是实时AI生成。三个情景只反映本轮表达偏好，不是人格测评。</p></div>${r.counts.map((n,i)=>`<div class="bar-row"><div class="row"><span>${esc(BANK.styles[i].tag)}</span><b>${n}/3</b></div><div class="progress"><span style="width:${n/3*100}%"></span></div></div>`).join('')}`}
+else if(r.id==='clinic'){more=`<h3>给你的邮件小处方</h3>${r.details.length?`<div class="explain">${r.details.map(d=>`<article><b>${esc(d.title)}</b><p>${esc(d.desc)}</p></article>`).join('')}</div>`:'<p class="small">保持清晰、真实的沟通习惯就很好。</p>'}<p class="small">这是娱乐性的邮件习惯反馈，不是医学或心理测评。</p>`}
+return `<section class="panel">${cardHTML(r)}${r.newBadge?`<div class="feedback"><b>✦ 新徽章解锁：${g.badge}</b>${r.newAll?' · 五枚徽章已集齐！':''}</div>`:''}${KIOSK&&scored(player)>0?`<div class="note"><label><input id="rankConsent" type="checkbox" ${player.publicRank?'checked':''}> 同意将昵称和竞技成绩展示在本机排行榜。</label></div>`:''}<div class="actions">${button('生成分享图片','share','primary')}${button('复制挑战链接','copy')}</div><div id="shareArea"></div><div style="margin-top:22px">${more}</div><div class="note"><b>邮知小提示：</b>${esc(g.tip)}</div><div class="actions">${button(r.id==='find'?'再破一案':r.id==='privacy'?'再保护一次秘密':'再玩一次','replay','primary')}${r.id==='survival'||r.id==='find'||r.id==='privacy'?button(r.id==='survival'?'重玩本轮':'重查本案','retrySame'):''}${button('返回大厅','hall')}${button('我的成就','achieve')}</div></section>`}
+function achieve(){const n=completed(player),t=total(player),r={title:titleFor(player),score:t,comment:n===5&&t===0?'五关全过，三项竞技全零。别人挑战满分，你挑战概率学。':n===5&&t===300?'从导师催稿到隐私保护，五枚徽章全部集齐，竞技挑战满分！':n===5?'五种邮件技能已经收集完毕，收件箱生存计划达成！':`已收集 ${n}/5 枚成就徽章，按自己的节奏探索邮件世界。`};return `<section class="panel"><h2 style="margin-bottom:15px">我的成就图鉴</h2>${cardHTML(r)}<div class="stats"><div class="stat"><span class="small">徽章收集</span><b>${n}/5</b></div><div class="stat"><span class="small">竞技最高分合计</span><b>${t}/300</b></div></div><div class="badge-grid">${games.map(g=>{const x=player.games[g.id];return `<div class="badge-tile ${x?.done?'':'locked'}" style="background:${g.color}"><div class="glyph">${g.glyph}</div><b>${g.badge}</b><span>${x?.done?(x.best!==undefined?'最高 '+x.best+'分':'已解锁'):'未解锁'}</span></div>`}).join('')}<div class="badge-tile ${n===5?'':'locked'}" style="background:#f0e4bf"><div class="glyph">🏆</div><b>全能徽章</b><span>${n===5?'已解锁':'集齐五枚解锁'}</span></div></div><div class="small">找茬已体验 ${player.games.find?.cases||0}/8 个案件 · 脱敏已体验 ${player.games.privacy?.cases||0}/8 个案例。重复挑战只保留最高分。</div><div class="actions">${button('生成综合成绩图片','shareAll','primary')}${button('复制挑战链接','copy')}</div><div id="shareArea"></div>${KIOSK?`<div class="note"><label><input id="rankConsent" type="checkbox" ${player.publicRank?'checked':''}> 同意将我的昵称、竞技积分及徽章数量显示在这台电脑的排行榜（可随时取消）。</label></div><div class="actions">${button('查看本机排行','rank')}${button('本机统计','stats')}</div>`:''}${personality()}<div class="actions">${button('返回大厅','hall','primary')}</div></section>`}
+function rank(){const people=db.players.filter(p=>p.publicRank&&scored(p)>0).sort((a,b)=>total(b)-total(a)||completed(b)-completed(a)||a.created-b.created);return `<section class="panel"><div class="row"><h2>🏆 本机邮件英雄榜</h2><span class="small">仅本浏览器 · 非全网</span></div><p class="small" style="margin:9px 0">仅显示同意上榜并完成至少一个竞技游戏的玩家。按总分、完成关数排序；同分同关数并列，不按速度。</p>${people.length?`<table class="rank"><thead><tr><th>排名</th><th>昵称</th><th>徽章</th><th>积分</th></tr></thead><tbody>${people.map((p,i)=>{const rank=people.findIndex(x=>total(x)===total(p)&&completed(x)===completed(p))+1;return `<tr><td>${rank}</td><td>${esc(p.nick)}</td><td>${completed(p)}/5</td><td><b>${total(p)}</b></td></tr>`}).join('')}</tbody></table>`:'<div class="mail">榜单还空着，等第一位邮件勇者来打卡！</div>'}<div class="actions">${player?button('我的成就 / 上榜设置','achieve','primary'):button('开始游戏','home','primary')}${button('本机统计','stats')}</div></section>`}
+function stats(){const active=db.players.filter(p=>completed(p)>0);return `<section class="panel"><h2>本机游玩统计</h2><p class="small">只统计当前浏览器创建并完成游戏的玩家。不代表全体扫码学生，不公开个人急诊分类。</p><div class="stats"><div class="stat"><span class="small">已参与玩家</span><b>${active.length}</b></div><div class="stat"><span class="small">集齐五枚</span><b>${active.filter(p=>completed(p)===5).length}</b></div></div>${games.map(g=>{const n=active.filter(p=>p.games[g.id]?.done).length;return `<div class="bar-row"><div class="row"><b>${g.name}</b><span class="small">${n}人</span></div><div class="progress"><span style="width:${active.length?n/active.length*100:0}%"></span></div></div>`}).join('')}<div class="actions">${button('本机排行','rank')}${player?button('返回大厅','hall','primary'):button('返回首页','home','primary')}</div></section>`}
+function nextPlayer(){if(screen==='game'&&round&&!confirm('本轮尚未结束，切换玩家将放弃本轮进度。继续？'))return;db.active[mode]=null;player=null;round=null;result=null;homeNick='';homeError='';save();goto('home')}
+function leaveHall(){if(screen==='game'&&round&&!confirm('本轮尚未结束，返回大厅将放弃本轮。继续？'))return;goto('hall')}
+async function copyLink(){const url=playLink();if(!url){toast('本地试玩版尚无公开网址，发布后即可复制挑战链接。');return}try{await navigator.clipboard.writeText(url);toast('挑战链接已复制')}catch{const a=document.createElement('textarea');a.value=url;a.style.position='fixed';a.style.opacity='0';document.body.append(a);a.select();try{if(document.execCommand('copy'))toast('挑战链接已复制');else prompt('复制这个挑战网址：',url)}catch{prompt('复制这个挑战网址：',url)}a.remove()}}
+function wrapCanvas(ctx,text,max){const lines=[];for(const para of String(text).split('\n')){let line='';for(const ch of Array.from(para)){if(line&&ctx.measureText(line+ch).width>max){lines.push(line);line=ch}else line+=ch}lines.push(line)}return lines}
+function shareCard(all){const r=all?{title:titleFor(player),score:total(player),comment:`已收集 ${completed(player)}/5 枚徽章 · ${completed(player)===5?'五关全部完成！':'今天也在邮件世界努力生存。'}`,game:null}:result;if(!r)return;const canvas=document.createElement('canvas');canvas.width=900;canvas.height=1140;const c=canvas.getContext('2d');if(!c){toast('浏览器不支持图片生成，请直接截图成绩卡。');return}const font=(size,bold=false)=>`${bold?'bold ':''}${size}px "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif`;function center(text,y,size,color,bold=false){c.font=font(size,bold);c.fillStyle=color;c.textAlign='center';for(const line of wrapCanvas(c,text,760)){c.fillText(line,450,y);y+=size*1.4}return y}c.fillStyle='#f8f3e6';c.fillRect(0,0,900,1140);c.fillStyle=r.game?.color||'#f0e4bf';c.fillRect(38,38,824,1064);c.strokeStyle='#292e37';c.lineWidth=5;c.strokeRect(38,38,824,1064);center('邮知助手 PRESENTS',110,27,'#625b4f',true);center('校园邮件生存指南',170,43,'#292e37',true);center(r.game?.name||'成就纪念卡',223,30,'#625b4f');c.fillStyle='#f6cc64';c.strokeStyle='#292e37';c.lineWidth=5;c.fillRect(365,263,170,104);c.strokeRect(365,263,170,104);c.beginPath();c.moveTo(365,263);c.lineTo(450,325);c.lineTo(535,263);c.stroke();let y=center(player.nick+' 的专属称号',419,32,'#625b4f');y=center(r.title,y+30,56,'#292e37',true);if(r.score!==undefined)y=center(r.score+' 分'+(all?' / 300':''),y+20,64,'#292e37',true);if(r.tag)y=center(r.tag,y+16,32,'#625b4f',true);y=center(r.comment,y+28,34,'#292e37',true);c.strokeStyle='#8b7b62';c.lineWidth=2;c.beginPath();c.moveTo(100,970);c.lineTo(800,970);c.stroke();center('今天，你敢回邮件吗？',1025,36,'#a33e35',true);center('截图分享 · 邀请好友挑战',1070,25,'#625b4f');const area=$('shareArea');if(!area)return;if(shareURL){URL.revokeObjectURL(shareURL);shareURL=null}try{const data=canvas.toDataURL('image/png');area.innerHTML=`<img class="share-preview" alt="游戏成绩分享图" src="${data}"><div class="actions"><a class="secondary" download="youzhi-result.png" href="${data}" style="text-align:center;text-decoration:none;flex:1">保存图片</a>${button('收起图片','closeShare')}</div><p class="small" style="text-align:center;margin-top:10px">微信内可长按图片保存，或直接截图。正式活动二维码将在发布后配置。</p>`;area.scrollIntoView({behavior:'smooth',block:'nearest'})}catch{toast('无法生成图片，请直接截图成绩卡。')}}
+app.addEventListener('submit',e=>{if(e.target.id==='nickForm'){e.preventDefault();homeNick=$('nickname').value;newPlayer(homeNick)}});app.addEventListener('input',e=>{if(e.target.id==='nickname'){homeNick=e.target.value;$('nickError').textContent=''}});app.addEventListener('change',e=>{if(e.target.id==='rankConsent'&&player){player.publicRank=e.target.checked;save();toast(e.target.checked?'已同意在本机展示成绩':'已退出本机排行榜')}});
+document.addEventListener('click',e=>{const b=e.target.closest('button[data-act]');if(!b||b.disabled)return;const act=b.dataset.act,i=Number(b.dataset.i);switch(act){case'random':randomNick();break;case'hall':if(player)leaveHall();else goto('home');break;case'home':goto('home');break;case'achieve':if(player)goto('achieve');break;case'rank':goto('rank');break;case'stats':goto('stats');break;case'nextPlayer':nextPlayer();break;case'kiosk':if(location.protocol==='file:'){const u=new URL(location.href);u.searchParams.set('mode','kiosk');location.href=u.href}else{const u=new URL(location.href);u.searchParams.set('mode','kiosk');location.href=u.href}break;case'fullscreen':if(document.fullscreenElement)document.exitFullscreen?.();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>toast('当前浏览器不支持网页全屏，请使用浏览器全屏功能。'));else toast('当前浏览器不支持网页全屏。');break;case'personality':{const u=CONFIG.personalityURL?safeURL(CONFIG.personalityURL):'';if(u)location.href=u;else toast('邮件人格测试即将开放，敬请期待！');break}case'start':start(b.dataset.id);break;case'replay':if(result)start(result.id);break;case'retrySame':if(result){const old=round;round={...old,idx:0,answers:[],selected:[],hint:false,submitted:false};result=null;goto('game')}break;case'survivalAnswer':if(screen==='game'&&round.id==='survival'&&round.answers[round.idx]===undefined){round.answers.push(i);render()}break;case'survivalNext':if(round.idx===2)finishSurvival();else{round.idx++;goto('game')}break;case'styleAnswer':if(screen==='game'&&round.id==='style'&&round.answers[round.idx]===undefined){round.answers.push(i);render()}break;case'styleNext':if(round.id==='style'&&round.answers[round.idx]!==undefined){if(round.idx===2)finishStyle();else{round.idx++;goto('game')}}break;case'token':if(round.selected.includes(i))round.selected=round.selected.filter(x=>x!==i);else if(round.selected.length<3)round.selected.push(i);else{toast('最多选3处，可取消已选项再选择。');break}render();break;case'hint':if(!round.hint){round.hint=true;render()}break;case'caseSubmit':finishCase();break;case'clinicToggle':round.selected=round.selected.includes(i)?round.selected.filter(x=>x!==i):[...round.selected,i];render();break;case'clinicSubmit':finishClinic();break;case'share':shareCard(false);break;case'shareAll':shareCard(true);break;case'copy':copyLink();break;case'closeShare':$('shareArea').innerHTML='';break}});
+// 刷新保留已完成的成绩/徽章；未完成的单轮不自动恢复。
+if(player)screen='hall';render();
+</script></body></html>
